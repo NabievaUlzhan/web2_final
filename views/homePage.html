@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/css/reset.css">
+  <link rel="stylesheet" href="/css/style.css">
+  <title>YumBook</title>
+</head>
+<body>
+  <header>
+    <div class="header__content">
+      <div class="header__content-logo">
+        <img src="https://www.svgrepo.com/show/277626/chef-hat-chef.svg">
+        <p><a href="/">YumBook</a></p>
+      </div>
+
+      <div class="header__content-menu">
+        <nav>
+          <ul class="header__menu-items">
+            <li><a href="/">Home</a></li>
+            <li><a href="/api/recipes">Recipes</a></li>
+            <li><a href="/api/favouritesPage">Favourites</a></li>
+            <li><a href="/api/createRecipe">Create Recipe</a></li>
+            <li><a href="/api/register">Register</a></li>
+            <li><a href="/api/login">Login</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="home__cover">
+      <div class="home__cover-poster"></div>
+      <div class="home__cover-wrap">
+        <div class="home__cover-text">
+            <h1 id="main__title">Discover Amazing Recipes</h1>
+            <p>Explore and create delicious meals with our community of passionate home cooks</p>  
+        </div>  
+      </div>
+    </section>
+
+    <section id="home__container">
+      <h2 class="home__title">Explore Recipe Categories</h2>
+      <p>Find exactly what you're craving from our diverse collection</p>
+
+      <div class="home__container-cards">
+        <a href="/api/recipes?category=Dessert">
+          <div class="home__cards-item" 
+            style="background-image: linear-gradient(
+              rgba(0, 0, 0, 0.2),
+              rgba(0, 0, 0, 0.2)
+            ), url('https://i.pinimg.com/736x/dc/ed/e8/dcede85989e982f79fa39da933a3d7af.jpg');">
+            <h4>Desserts</h4>
+          </div>  
+        </a>
+        
+        <a href="/api/recipes?category=First course">
+          <div class="home__cards-item" 
+            style="background-image: linear-gradient(
+              rgba(0, 0, 0, 0.2),
+              rgba(0, 0, 0, 0.2)
+            ), url('https://i.pinimg.com/736x/fc/3d/d8/fc3dd8e101ee74115f0377a58e88ff6b.jpg');">
+            <h4>First course</h4>
+          </div>  
+        </a>
+        
+        <a href="/api/recipes?category=Main course">
+          <div class="home__cards-item" 
+            style="background-image: linear-gradient(
+              rgba(0, 0, 0, 0.2),
+              rgba(0, 0, 0, 0.2)
+            ), url('https://i.pinimg.com/736x/3a/78/81/3a78811ee6f53ed964ae66da0f7e1aa5.jpg');">
+            <h4>Main course</h4>
+          </div>  
+        </a>
+        
+        <a href="/api/recipes?category=Drinks">
+          <div class="home__cards-item" 
+            style="background-image: linear-gradient(
+              rgba(0, 0, 0, 0.2),
+              rgba(0, 0, 0, 0.2)
+            ), url('https://i.pinimg.com/1200x/78/4e/31/784e316bd4c07a6e7050c484c3c189dd.jpg');">
+            <h4>Drinks</h4>
+          </div>  
+        </a>
+
+      </div>
+    </section>
+
+    <section id="home__container" style="background-color: #f2ede0;">
+      <h2 class="home__title">Why Choose YumBook</h2>
+      <p>The perfect platform for food enthusiasts of all levels</p>
+
+      <div class="home__container-cards">
+        <div class="home__container-card">
+          <div class="home__card-poster">
+            <img src="https://www.svgrepo.com/show/347809/people.svg" alt="">
+          </div>
+          <h3>Community Driven</h3>
+          <p>Discover recipes shared by passionate home cooks from around the world</p>
+        </div>
+
+        <div class="home__container-card">
+          <div class="home__card-poster">
+            <img src="https://www.svgrepo.com/show/347701/clock.svg" alt="">
+          </div>
+          <h3>Quick & Easy</h3>
+          <p>Find recipes that fit your schedule, from 15-minute meals to weekend projects</p>
+        </div>
+
+        <div class="home__container-card">
+          <div class="home__card-poster">
+            <img src="https://www.svgrepo.com/show/347852/star.svg" alt="">
+          </div>
+          <h3>Highly Rated</h3>
+          <p>Every recipe is tested and rated by our community for guaranteed deliciousness</p>
+        </div>  
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="footer__content">
+      <h2 class="home__title">Get the Best Recipes Weekly</h2>
+      <p>Join 25,000+ food lovers and get hand-picked recipes, cooking tips, and seasonal collections delivered to your inbox every Tuesday.</p>
+      <button><a href="/api/login">Login</a></button>  
+    </div>
+  </footer>
+
+  <script src="/js/homePage.js"></script>
+
+</body>
+</html>
